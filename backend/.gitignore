@@ -1,0 +1,41 @@
+# =========================
+# Spring Boot / Java
+# =========================
+
+# Build output
+target/
+*.jar
+*.war
+*.class
+
+# Maven / Gradle
+.mvn/
+mvnw
+mvnw.cmd
+.gradle/
+build/
+
+# =========================
+# CONFIG (VERY IMPORTANT)
+# =========================
+
+# Secrets / configs (DO NOT PUSH)
+src/main/resources/application.properties
+src/main/resources/application.yml
+src/main/resources/application-local.properties
+
+# Logs
+*.log
+logs/
+
+# =========================
+# IDE
+# =========================
+
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
