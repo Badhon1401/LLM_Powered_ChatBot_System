@@ -14,7 +14,7 @@
 |-----------|-------------------------------------|
 | Frontend  | Next.js 14, Tailwind CSS, TypeScript |
 | Backend   | Spring Boot 3.2, Spring Security, JPA |
-| AI Model  | DeepSeek R1 via OpenRouter API      |
+| AI Model  | InclusionAI: Ring-2.6-1T via OpenRouter API      |
 | Database  | H2 (dev) / PostgreSQL (prod)        |
 | Auth      | JWT (jjwt 0.12)                     |
 
@@ -130,7 +130,7 @@ npm run dev
    ```
    app.openrouter.api-key=sk-or-v1-XXXXXXXXXXXXXXXX
    ```
-4. The model is pre-configured as `deepseek/deepseek-r1-0528:free` (free tier)
+4. The model is pre-configured as `InclusionAI: Ring-2.6-1T` (free tier)
 
 ---
 
@@ -149,7 +149,7 @@ Spring Boot Backend (port 8080)
     │  JwtAuthFilter validates Bearer token on every /api/chat/** request
     │  ChatService saves user message to DB, calls LLM, saves AI reply
     ▼
-LlmService → OpenRouter API → DeepSeek R1
+LlmService → OpenRouter API → InclusionAI: Ring-2.6-1T
     │
     ▼
 H2 / PostgreSQL  (users + messages tables, per-user history)
